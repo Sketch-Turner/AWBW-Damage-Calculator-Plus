@@ -278,7 +278,7 @@ const LUCK_DATA = {
     ]
 };
 const CO_DATA = {
-    "Andy": {
+    "andy": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -412,7 +412,7 @@ const CO_DATA = {
             }
         }
     },
-    "Hachi": {
+    "hachi": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 0.9, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 0.5, "attack_bonus_plain": 0},
@@ -546,7 +546,7 @@ const CO_DATA = {
             }
         }
     },
-    "Jake": {
+    "jake": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0.1},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0.2},
@@ -680,7 +680,7 @@ const CO_DATA = {
             }
         }
     },
-    "Max": {
+    "max": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -814,7 +814,7 @@ const CO_DATA = {
             }
         }
     },
-    "Nell": {
+    "nell": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 19, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 59, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -948,7 +948,7 @@ const CO_DATA = {
             }
         }
     },
-    "Rachel": {
+    "rachel": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 39, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -1085,7 +1085,7 @@ const CO_DATA = {
             }
         }
     },
-    "Sami": {
+    "sami": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -1219,7 +1219,7 @@ const CO_DATA = {
             }
         }
     },
-    "Colin": {
+    "colin": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 0.8, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 0.8, "attack_bonus_plain": 0},
@@ -1353,7 +1353,7 @@ const CO_DATA = {
             }
         }
     },
-    "Grit": {
+    "grit": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -1487,7 +1487,7 @@ const CO_DATA = {
             }
         }
     },
-    "Olaf": {
+    "olaf": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -1621,7 +1621,7 @@ const CO_DATA = {
             }
         }
     },
-    "Sasha": {
+    "sasha": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -1755,7 +1755,7 @@ const CO_DATA = {
             }
         }
     },
-    "Drake": {
+    "drake": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -1889,7 +1889,7 @@ const CO_DATA = {
             }
         }
     },
-    "Eagle": {
+    "eagle": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -2023,7 +2023,7 @@ const CO_DATA = {
             }
         }
     },
-    "Javier": {
+    "javier": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0.2, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0.4, "tower_multiplier": 2, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -2157,7 +2157,7 @@ const CO_DATA = {
             }
         }
     },
-    "Jess": {
+    "jess": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -2291,7 +2291,7 @@ const CO_DATA = {
             }
         }
     },
-    "Grimm": {
+    "grimm": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -2425,7 +2425,7 @@ const CO_DATA = {
             }
         }
     },
-    "Kanbei": {
+    "kanbei": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1.2, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1.2, "attack_bonus_plain": 0},
@@ -2559,7 +2559,7 @@ const CO_DATA = {
             }
         }
     },
-    "Sensei": {
+    "sensei": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -2693,7 +2693,7 @@ const CO_DATA = {
             }
         }
     },
-    "Sonja": {
+    "sonja": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0.5, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 9, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0.5, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 9, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -2827,7 +2827,7 @@ const CO_DATA = {
             }
         }
     },
-    "Adder": {
+    "adder": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -2961,7 +2961,7 @@ const CO_DATA = {
             }
         }
     },
-    "Flak": {
+    "flak": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 24, "bad_luck": 9, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 49, "bad_luck": 19, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -3095,7 +3095,7 @@ const CO_DATA = {
             }
         }
     },
-    "Hawke": {
+    "hawke": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -3229,7 +3229,7 @@ const CO_DATA = {
             }
         }
     },
-    "Jugger": {
+    "jugger": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 29, "bad_luck": 14, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 54, "bad_luck": 24, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -3363,7 +3363,7 @@ const CO_DATA = {
             }
         }
     },
-    "Kindle": {
+    "kindle": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0.4, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0.8, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -3497,7 +3497,7 @@ const CO_DATA = {
             }
         }
     },
-    "Koal": {
+    "koal": {
         "Global": {
             "D2D": {"attack_bonus_road": 0.1, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0.2, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -3631,7 +3631,7 @@ const CO_DATA = {
             }
         }
     },
-    "Lash": {
+    "lash": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -3765,7 +3765,7 @@ const CO_DATA = {
             }
         }
     },
-    "Sturm": {
+    "sturm": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
@@ -3903,7 +3903,7 @@ const CO_DATA = {
             }
         }
     },
-    "Vonbolt": {
+    "vonbolt": {
         "Global": {
             "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
             "COP": null,
@@ -4039,7 +4039,141 @@ const CO_DATA = {
                 "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
             }
         }
-    }
+    },
+    "cloneandy": {
+		"Global": {
+			"D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
+			"COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
+			"SCOP": null
+		},
+		"Units":{
+			"1": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"2": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"3": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"4": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"5": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"6": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0, "defense": 0.1},
+				"SCOP": null
+			},
+			"7": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"8": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"9": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"10": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"11": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"12": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"13": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"14": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0, "defense": 0.1},
+				"SCOP": null
+			},
+			"15": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"16": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"17": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0, "defense": 0.1},
+				"SCOP": null
+			},
+			"18": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"28": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0, "defense": 0.1},
+				"SCOP": null
+			},
+			"29": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"30": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"46": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"960900": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			},
+			"968731": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0, "defense": 0.1},
+				"SCOP": null
+			},
+			"1141438": {
+				"D2D": {"attack": 0, "defense": 0},
+				"COP": {"attack": 0.1, "defense": 0.1},
+				"SCOP": null
+			}
+		}
+	}
 };
 const AMMO_USE = [
     [0, 9, 6, 7, 13, 15, 28, 968731, 12, 29, 16, 11, 1, 17, 3, 2, 1141438, 10, 46, 960900, 5, 8, 30, 18, 14, 4],
@@ -4126,34 +4260,44 @@ const SECONDARY_DAMAGE = [
     [4, 5, 45, 45, 10, 0, 0, 0, 0, 0, 0, 0, 75, 0, 1, 70, 1, 30, 1, 6, 40, 55, 0, 0, 40, 6]
 ];
 const CO_LIST = {
-    "andy":{"co_name":"Andy","co_id":1},
-    "grit":{"co_name":"Grit","co_id":2},
-    "kanbei":{"co_name":"Kanbei","co_id":3},
-    "drake":{"co_name":"Drake","co_id":5},
-    "max":{"co_name":"Max","co_id":7},
-    "sami":{"co_name":"Sami","co_id":8},
-    "olaf":{"co_name":"Olaf","co_id":9},
-    "eagle":{"co_name":"Eagle","co_id":10},
-    "adder":{"co_name":"Adder","co_id":11},
-    "hawke":{"co_name":"Hawke","co_id":12},
-    "sensei":{"co_name":"Sensei","co_id":13},
-    "jess":{"co_name":"Jess","co_id":14},
-    "colin":{"co_name":"Colin","co_id":15},
-    "lash":{"co_name":"Lash","co_id":16},
-    "hachi":{"co_name":"Hachi","co_id":17},
-    "sonja":{"co_name":"Sonja","co_id":18},
-    "sasha":{"co_name":"Sasha","co_id":19},
-    "grimm":{"co_name":"Grimm","co_id":20},
-    "koal":{"co_name":"Koal","co_id":21},
-    "jake":{"co_name":"Jake","co_id":22},
-    "kindle":{"co_name":"Kindle","co_id":23},
-    "nell":{"co_name":"Nell","co_id":24},
-    "flak":{"co_name":"Flak","co_id":25},
-    "jugger":{"co_name":"Jugger","co_id":26},
-    "javier":{"co_name":"Javier","co_id":27},
-    "rachel":{"co_name":"Rachel","co_id":28},
-    "sturm":{"co_name":"Sturm","co_id":29},
-    "vonbolt":{"co_name":"VonBolt","co_id":30}
+    andy: { co_name: "Andy", co_id: 1, page: 0, src: "terrain/aw2/dsandy.png?v=1" },
+    grit: { co_name: "Grit", co_id: 2, page: 0, src: "terrain/aw2/dsgrit.png?v=1" },
+    kanbei: { co_name: "Kanbei", co_id: 3, page: 0, src: "terrain/aw2/dskanbei.png?v=1" },
+    drake: { co_name: "Drake", co_id: 5, page: 0, src: "terrain/aw2/dsdrake.png?v=1" },
+    max: { co_name: "Max", co_id: 7, page: 0, src: "terrain/aw2/dsmax.png?v=1" },
+    sami: { co_name: "Sami", co_id: 8, page: 0, src: "terrain/aw2/dssami.png?v=1" },
+    olaf: { co_name: "Olaf", co_id: 9, page: 0, src: "terrain/aw2/dsolaf.png?v=1" },
+    eagle: { co_name: "Eagle", co_id: 10, page: 0, src: "terrain/aw2/dseagle.png?v=1" },
+    adder: { co_name: "Adder", co_id: 11, page: 0, src: "terrain/aw2/dsadder.png?v=1" },
+    hawke: { co_name: "Hawke", co_id: 12, page: 0, src: "terrain/aw2/dshawke.png?v=1" },
+    sensei: { co_name: "Sensei", co_id: 13, page: 0, src: "terrain/aw2/dssensei.png?v=1" },
+    jess: { co_name: "Jess", co_id: 14, page: 0, src: "terrain/aw2/dsjess.png?v=1" },
+    colin: { co_name: "Colin", co_id: 15, page: 0, src: "terrain/aw2/dscolin.png?v=1" },
+    lash: { co_name: "Lash", co_id: 16, page: 0, src: "terrain/aw2/dslash.png?v=1" },
+    hachi: { co_name: "Hachi", co_id: 17, page: 0, src: "terrain/aw2/dshachi.png?v=1" },
+    sonja: { co_name: "Sonja", co_id: 18, page: 0, src: "terrain/aw2/dssonja.png?v=1" },
+    sasha: { co_name: "Sasha", co_id: 19, page: 0, src: "terrain/aw2/dssasha.png?v=1" },
+    grimm: { co_name: "Grimm", co_id: 20, page: 0, src: "terrain/aw2/dsgrimm.png?v=1" },
+    koal: { co_name: "Koal", co_id: 21, page: 0, src: "terrain/aw2/dskoal.png?v=1" },
+    jake: { co_name: "Jake", co_id: 22, page: 0, src: "terrain/aw2/dsjake.png?v=1" },
+    kindle: { co_name: "Kindle", co_id: 23, page: 0, src: "terrain/aw2/dskindle.png?v=1" },
+    nell: { co_name: "Nell", co_id: 24, page: 0, src: "terrain/aw2/dsnell.png?v=1" },
+    flak: { co_name: "Flak", co_id: 25, page: 0, src: "terrain/aw2/dsflak.png?v=1" },
+    jugger: { co_name: "Jugger", co_id: 26, page: 0, src: "terrain/aw2/dsjugger.png?v=1" },
+    javier: { co_name: "Javier", co_id: 27, page: 0, src: "terrain/aw2/dsjavier.png?v=1" },
+    rachel: { co_name: "Rachel", co_id: 28, page: 0, src: "terrain/aw2/dsrachel.png?v=1" },
+    sturm: { co_name: "Sturm", co_id: 29, page: 0, src: "terrain/aw2/dssturm.png?v=1" },
+    vonbolt: { co_name: "Von Bolt", co_id: 30, page: 0, src: "terrain/aw2/dsvonbolt.png?v=1" },
+
+    cloneandy: { co_name: "Clone Andy", co_id: 31, page: 1, src: "terrain/co-portraits/2026-mac/cloneandy.png?v=1" },
+    campaignsturm: { co_name: "Campaign Sturm", co_id: 32, page: 1, src: "terrain/co-portraits/2026-mac/campaign_sturm.png?v=1" },
+    aw1drake: { co_name: "AW1 Drake", co_id: 33, page: 1, src: "terrain/co-portraits/2026-mac/aw1_drake.png?v=1" },
+    aw1olaf: { co_name: "AW1 Olaf", co_id: 34, page: 1, src: "terrain/co-portraits/2026-mac/aw1_olaf.png?v=1" },
+    aw1max: { co_name: "AW1 Max", co_id: 35, page: 1, src: "terrain/co-portraits/2026-mac/aw1_max.png?v=1" },
+    dsjess: { co_name: "DS Jess", co_id: 36, page: 2, src: "terrain/co-portraits/2026-mac/ds_jess.png?v=1" },
+    dskanbei: { co_name: "DS Kanbei", co_id: 37, page: 2, src: "terrain/co-portraits/2026-mac/ds_kanbei.png?v=1" },
+    dsolaf: { co_name: "DS Olaf", co_id: 38, page: 2, src: "terrain/co-portraits/2026-mac/ds_olaf.png?v=1" },
+    dssonja: { co_name: "DS Sonja", co_id: 39, page: 2, src: "terrain/co-portraits/2026-mac/ds_sonja.png?v=1" }
 };
 const TERRAIN_MENU_LIST = {
     "plain": {"terrain_name":"Plain","terrain_id":1,"terrain_defense":1},
@@ -4388,7 +4532,7 @@ const UNIT_LIST = {
 };
 const DEFAULT_ATTACKER = {
     "cities": 0,
-    "co": {"co_name": "Andy", "co_id": 1},
+    "co": { co_name: "Andy", co_id: 1, page: 0, src: "terrain/aw2/dsandy.png?v=1" },
     "country": {"code": "os", "name": "orangestar"},
     "funds": 0,
     "hp": 100,
@@ -4399,7 +4543,7 @@ const DEFAULT_ATTACKER = {
 };
 const DEFAULT_DEFENDER = {
     "cities": 0,
-    "co": {"co_name": "Andy", "co_id": 1},
+    "co": { co_name: "Andy", co_id: 1, page: 0, src: "terrain/aw2/dsandy.png?v=1" },
     "country": {"code": "bm", "name": "bluemoon"},
     "funds": 0,
     "hp": 100,
@@ -4972,7 +5116,7 @@ class CalcNode {
                 <div class="co-options" id="calc-plus-options">
                     <div class="co option">
                         <div class="selected-co ${this.safeModeOn && !atRoot ? 'calc-plus-locked' : ''}">
-                            <img src="terrain/aw2/ds${this.attacker['co']['co_name'].toLowerCase().replace(' ', '')}.png?v=1" class="border co_portrait">
+                            <img src="${CO_LIST[this.attacker.co.co_name.toLowerCase().replace(' ', '')].src}" class="border co_portrait">
                         </div>
                     </div>
                 </div>
@@ -5000,8 +5144,12 @@ class CalcNode {
                 <div>
                     <div class="power-options ${this.safeModeOn && !atRoot && this.parent.attacker['power'] !== 'N' ? 'calc-plus-locked' : ''}" id="calc-plus-options" style="flex-direction: column; width: 57px">
                         <div class="option" style="margin: 0px 0px;">
-                            <img src="terrain/aw2/redstar.gif" ${((this.attacker['power'] === 'Y') ? 'id="calc-plus-blue-border"' : '') + 'class="toggle-cop"'}> 
-                            <img src="terrain/aw2/bluestar.gif" ${((this.attacker['power'] === 'S') ? 'id="calc-plus-blue-border"' : '') + 'class="toggle-scop"'}>
+                            ${CO_DATA[this.attacker.co.co_name.toLowerCase().replace(' ', '')].Global.COP ? `
+                                <img src="terrain/aw2/redstar.gif" ${this.attacker.power === 'Y' ? 'id="calc-plus-blue-border"' : ''} class="toggle-cop">
+                            ` : ''}
+                            ${CO_DATA[this.attacker.co.co_name.toLowerCase().replace(' ', '')].Global.SCOP ? `
+                                <img src="terrain/aw2/bluestar.gif" ${this.attacker.power === 'S' ? 'id="calc-plus-blue-border"' : ''} class="toggle-scop">
+                            ` : ''}
                         </div>
                     </div> 
                     <div class="ammo-options" id="calc-plus-ammo-options"${attackerNoSecondary ? 'style="visibility: hidden;"' : ''}>
@@ -5035,7 +5183,7 @@ class CalcNode {
                 <div class="co-options" id="calc-plus-options">
                     <div class="co option">
                         <div class="selected-co ${this.safeModeOn && !atRoot ? 'calc-plus-locked' : ''}">
-                            <img src="terrain/aw2/ds${this.defender['co']['co_name'].toLowerCase().replace(' ', '')}.png?v=1" class="border co_portrait">
+                            <img src="${CO_LIST[this.defender.co.co_name.toLowerCase().replace(' ', '')].src}" class="border co_portrait">
                         </div>
                     </div>
                 </div>
@@ -5063,8 +5211,12 @@ class CalcNode {
                 <div>
                     <div class="power-options ${this.safeModeOn && !atRoot ? 'calc-plus-locked' : ''}" id="calc-plus-options" style="flex-direction: column; width: 57px">
                         <div class="option" style="margin: 0px 0px;">
-                            <img src="terrain/aw2/redstar.gif" ${((this.defender['power'] === 'Y') ? 'id="calc-plus-blue-border"' : '') + 'class="toggle-cop"'}> 
-                            <img src="terrain/aw2/bluestar.gif" ${((this.defender['power'] === 'S') ? 'id="calc-plus-blue-border"' : '') + 'class="toggle-scop"'}>
+                            ${CO_DATA[this.defender.co.co_name.toLowerCase().replace(' ', '')].Global.COP ? `
+                                <img src="terrain/aw2/redstar.gif" ${this.defender.power === 'Y' ? 'id="calc-plus-blue-border"' : ''} class="toggle-cop">
+                            ` : ''}
+                            ${CO_DATA[this.defender.co.co_name.toLowerCase().replace(' ', '')].Global.SCOP ? `
+                                <img src="terrain/aw2/bluestar.gif" ${this.defender.power === 'S' ? 'id="calc-plus-blue-border"' : ''} class="toggle-scop">
+                            ` : ''}
                         </div>
                     </div> 
                     <div class="ammo-options" id="calc-plus-ammo-options"${defenderNoSecondary ? 'style="visibility: hidden;"' : ''}>
@@ -5118,7 +5270,7 @@ class CalcNode {
                             </span>
                         </div>
                         <div class="calc-plus-summary-image ${variableStyle}">
-                            <img src="terrain/aw2/ds${this.attacker['co']['co_name'].toLowerCase().replace(' ', '')}.png?v=1" style="width: 34px">
+                            <img src="${CO_LIST[this.attacker.co.co_name.toLowerCase().replace(' ', '')].src}" style="width: 34px">
                         </div>
                         <div class="calc-plus-summary-image ${variableStyle}" ${this.attacker.power === 'N' ? 'style="display: none;"' : 'style="border: none;"'}>
                             ${this.attacker.power === 'Y' ? '<img src="terrain/aw2/redstar.gif" style="width: 23px">' : 
@@ -5147,7 +5299,7 @@ class CalcNode {
                             </span>
                         </div>
                         <div class="calc-plus-summary-image ${variableStyle}">
-                            <img src="terrain/aw2/ds${this.defender['co']['co_name'].toLowerCase().replace(' ', '')}.png?v=1" style="width: 34px">
+                            <img src="${CO_LIST[this.defender.co.co_name.toLowerCase().replace(' ', '')].src}" style="width: 34px">
                         </div>
                         <div class="calc-plus-summary-image ${variableStyle}" ${this.defender.power === 'N' ? 'style="display: none;"' : 'style="border: none;"'}>
                             ${this.defender.power === 'Y' ? '<img src="terrain/aw2/redstar.gif" style="width: 23px">' : 
@@ -5669,18 +5821,16 @@ class BuiltinCalculator {
     
     // lookup global data
     lookupGlobal(unit, key) {
-        const lname = unit.co.co_name.toLowerCase().replace(' ', '');
-        const name = lname.charAt(0).toUpperCase() + lname.slice(1);
+        const name = unit.co.co_name.toLowerCase().replace(' ', '');
         const power = (unit.power === "N") ? "D2D" : (unit.power === "Y") ? "COP" : "SCOP";
         return CO_DATA[name]["Global"][power][key];
     }
 
     // lookup unit specific data
     lookupUnit(unit, key) {
-        const lname = unit.co.co_name.toLowerCase().replace(' ', '');
-        const name = lname.charAt(0).toUpperCase() + lname.slice(1);
+        const name = unit.co.co_name.toLowerCase().replace(' ', '');
         const power = (unit.power === "N") ? "D2D" : (unit.power === "Y") ? "COP" : "SCOP";
-        return CO_DATA[name]["Units"][unit.unit.units_id][power][key]
+        return CO_DATA[name]["Units"][unit.unit.units_id][power][key];
     }
 
     // get HP as displayed on map
@@ -6527,7 +6677,7 @@ class DamageCalculator {
 
         return {
             "cities": props,
-            "co": {"co_name": clicked_unit_player.co_name, "co_id": clicked_unit_player.players_co_id},
+            "co": CO_LIST[clicked_unit_player.co_name.toLowerCase().replace(' ', '')],
             "country": {"code": clicked_unit_player.countries_code, "name": clicked_unit_player.countries_name.replace(" ", "").toLowerCase()},
             "funds": clicked_unit_player.players_funds,
             "hp": hp,
@@ -6708,7 +6858,7 @@ class DamageCalculator {
 
         return {
             "cities": parseInt(clicked_unit_player.numProperties) + clicked_player_prop_diff,
-            "co": {"co_name": clicked_unit_player.co_name, "co_id": clicked_unit_player.players_co_id},
+            "co": CO_LIST[clicked_unit_player.co_name.toLowerCase().replace(' ', '')],
             "country": {"code": clicked_unit_player.countries_code, "name": clicked_unit_player.countries_name.replace(" ", "").toLowerCase()},
             "funds": funds,
             "hp": hp,
@@ -6780,7 +6930,7 @@ class DamageCalculator {
 
         return {
             "cities": parseInt(player.numProperties) || 0,
-            "co": {"co_name": player.co_name, "co_id": player.players_co_id},
+            "co": CO_LIST[clicked_unit_player.co_name.toLowerCase().replace(' ', '')],
             "country": {"code": player.countries_code, "name": player.countries_name.replace(" ", "").toLowerCase()},
             "funds": parseInt(player.players_funds) || 0,
             "hp": parseInt(unit.units_hit_points) * 10 || 100,
@@ -6791,43 +6941,33 @@ class DamageCalculator {
         };
     }
 
+    // Returns CO menu HTML
+    buildCOMenu() {
+        return `
+            <div class="calc-plus-co-menu" id="calc-plus-select-co" node-id="00" player-id="?" style="display: none; position: absolute; z-index: ${Z_INDEX}; top:0px; left:0px; width:155px;">
+
+                <div class="calc-plus-co-menu-tabs">
+                    <button class="active" data-page="0">AWBW</button>
+                    <button data-page="1">AW1</button>
+                    <button data-page="2">AWDS</button>
+                </div>
+
+                <div class="calc-plus-co-menu-content">
+                    <div class="calc-plus-co-menu-page active" data-page="0"></div>
+                    <div class="calc-plus-co-menu-page" data-page="1"></div>
+                    <div class="calc-plus-co-menu-page" data-page="2"></div>
+                </div>
+            </div>
+        `;
+    }
+
     //add calc
     buildCalculator() {
         const dc = document.getElementById('calculator');
 
         //insert html
-        const co_menu = `
-        <div class="co-menu" id="calc-plus-select-co" node-id="00" player-id="?" style="display: none; position: absolute; z-index: ${Z_INDEX}; top:0px; left:0px; width:166px;">
-            <img src="terrain/aw2/dsandy.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsgrit.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dskanbei.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsdrake.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsmax.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dssami.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsolaf.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dseagle.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsadder.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dshawke.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dssensei.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsjess.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dscolin.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dslash.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dshachi.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dssonja.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dssasha.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsgrimm.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dskoal.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsjake.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dskindle.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsnell.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsflak.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsjugger.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsjavier.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsrachel.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dssturm.png?v=1" class="co_portrait">
-            <img src="terrain/aw2/dsvonbolt.png?v=1" class="co_portrait">
-        </div>
-        `;
+        const co_menu = this.buildCOMenu();
+
         const terrain_menu = `
         <div class="terrain terrain-menu" id="calc-plus-select-terrain" node-id="00" player-id="?" style="display: none; position: absolute; z-index: ${Z_INDEX}; top:0px; left:0px; width:135px;">
             <img class="calc-plus-terrain-image" src="terrain/ani/plain.gif">
@@ -7487,23 +7627,55 @@ class DamageCalculator {
 
         //select co menu
         const selectCOMenu = document.getElementById('calc-plus-select-co');
+
+        Object.entries(CO_LIST).forEach(([key, co]) => {
+            const page = selectCOMenu.querySelector(`.calc-plus-co-menu-page[data-page="${co.page}"]`);
+
+            if (!page) return;
+
+            const img = document.createElement('img');
+            img.src = co.src;
+            img.className = 'co_portrait';
+            img.dataset.co = key;
+
+            page.appendChild(img);
+        });
+
         selectCOMenu.addEventListener('click', (event) => {
-            //let valueChanges = {'a_towers': false, 'a_cities': false, 'funds': false, 'power': false, 'co': false, 'd_towers': false, 'd_cities': false};
-            //detect co
-            const co = event.target.closest('.co_portrait').src.split('/ds')[1].split('.')[0];
-            //detect node
-            const node = this.currentNode;
-            //detect attacker/defender and set node
-            if (selectCOMenu.getAttribute('player-id') === 'attack') {
-                node.attacker['co'] = CO_LIST[co];
-            } else {
-                node.defender['co'] = CO_LIST[co];
+            //detect tab
+            const tab = event.target.closest('.calc-plus-co-menu-tabs button');
+            if (tab) {
+                const page = tab.dataset.page;
+
+                selectCOMenu.querySelectorAll('.calc-plus-co-menu-tabs button').forEach(button => {
+                    button.classList.toggle('active', button === tab);
+                });
+
+                selectCOMenu.querySelectorAll('.calc-plus-co-menu-page').forEach(panel => {
+                    panel.classList.toggle('active', panel.dataset.page === page);
+                });
+
+                return;
             }
+
+            //detect co
+            const portrait = event.target.closest('.co_portrait');
+            if (!portrait) return;
+
+            const co = portrait.dataset.co;
+            const node = this.currentNode;
+
+            if (selectCOMenu.getAttribute('player-id') === 'attack') {
+                node.attacker.co = CO_LIST[co];
+            } else {
+                node.defender.co = CO_LIST[co];
+            }
+
             this.closeMenu('select-co');
             this.currentNode.refactor();
             this.orient();
-            calcDisplay.innerHTML = this.getInnerHTML(); // Update the display\
-            this.saveSession(); //save session data
+            calcDisplay.innerHTML = this.getInnerHTML();
+            this.saveSession();
         });
 
         //select terrain
