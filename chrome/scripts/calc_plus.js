@@ -234,6 +234,11 @@ const LUCK_DATA = {
         {"a": -0.5, "b": -9.5, "c": 55.0, "lower": -9, "upper": 0},
         {"a": 0.5, "b": -10.5, "c": 55.0, "lower": 0, "upper": 9}
     ],
+    "DS Sonja": [
+        {"a": -1.0, "b": -9.0, "c": 80.0, "lower": -4, "upper": 0},
+        {"a": 0.0, "b": -10.0, "c": 80.0, "lower": 0, "upper": 5},
+        {"a": 1.0, "b": -21.0, "c": 110.0, "lower": 5, "upper": 9}
+    ],
     "Rachel_COP": [
         {"a": 0.0, "b": -2.5, "c": 100.0, "lower": 0, "upper": 39}
     ],
@@ -5109,6 +5114,140 @@ const CO_DATA = {
             }
         }
     },
+    "dssonja": {
+        "Global": {
+            "D2D": {"good_luck": 9, "bad_luck": 4, "unit_cost": 1, "terrain_star_penalty": 1},
+            "COP": {"good_luck": 9, "bad_luck": 4, "unit_cost": 1, "terrain_star_penalty": 2},
+            "SCOP": {"good_luck": 9, "bad_luck": 4, "unit_cost": 1, "terrain_star_penalty": 3}
+        },
+        "Units":{
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            }
+        }
+    },
 };
 const AMMO_USE = [
     [0, 9, 6, 7, 13, 15, 28, 968731, 12, 29, 16, 11, 1, 17, 3, 2, 1141438, 10, 46, 960900, 5, 8, 30, 18, 14, 4],
@@ -5559,6 +5698,8 @@ class CalcNode {
             key = name + '_' + ((unit.power === 'Y') ? "COP" : (unit.power === 'S') ? "SCOP" : "D2D");
         } else if (name === "Sonja") {
             key = "Sonja";
+        } else if (name === "DS Sonja") {
+            key = "DS Sonja";
         } else if (name === "Rachel" && unit.power === 'Y') {
             key = name + "_COP";
         } else {
@@ -5584,7 +5725,7 @@ class CalcNode {
         const defender_ammo = this.defender.unit.units_ammo;
         this.attacker.unit.units_ammo = (this.attackerNoAmmoToggled) ? 0 : 1;
         this.defender.unit.units_ammo = (this.defenderNoAmmoToggled) ? 0 : 1;
-        const swap = (this.defender.power === 'S') && (this.defender.co.co_name === "Sonja") && (this.builtinCalc.canCounter(this.attacker, this.defender));
+        const swap = (this.defender.power === 'S') && (['Sonja', 'DS Sonja'].includes(this.defender.co.co_name)) && (this.builtinCalc.canCounter(this.attacker, this.defender));
         this.attacker.unit.units_ammo = attacker_ammo;
         this.defender.unit.units_ammo = defender_ammo;
         return swap;
@@ -6665,7 +6806,7 @@ class BuiltinCalculator {
         const minLuck = this.lookupGlobal(attacker, "bad_luck");
         const maxLuck = this.lookupGlobal(attacker, "good_luck");
         const attackerHP = this.getDisplayHP(attacker);
-        const defenseValue = this.getDefense(defender, this.isIndirect(attacker));
+        const defenseValue = this.getDefense(defender, attacker);
         
         let minDamage = 0;
         let maxDamage = 0;
@@ -6772,7 +6913,9 @@ class BuiltinCalculator {
     }
 
     // get defense as percentage. 100 = no defense boost
-    getDefense(defender, attacker_indirect) {
+    getDefense(defender, attacker) {
+        const attacker_indirect = this.isIndirect(attacker);
+
         // CO D2D/COP/SCOP
         let coBonus = this.lookupUnit(defender, "defense");
 
@@ -6806,6 +6949,12 @@ class BuiltinCalculator {
                     base_def += 2;
                 }
             }
+
+            // DS Sonja
+            if (attacker.co.co_name === 'DS Sonja') {
+                base_def = Math.max(0, base_def - this.lookupGlobal(attacker, 'terrain_star_penalty'));
+            }
+
             terrain_def =  base_def * this.getDisplayHP(defender) / 100;
         }
 
