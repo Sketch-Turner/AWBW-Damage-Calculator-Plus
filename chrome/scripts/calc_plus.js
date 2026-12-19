@@ -7389,7 +7389,7 @@ class DamageCalculator {
             vals.push(`${idx}: [${r}, ${g}, ${b}, ${a}]`);
         }
         const sig = `{${vals.join(", ")}}`;
-        console.log(sig, TERRAIN_SIGNATURES[sig]);
+        //console.log(sig, TERRAIN_SIGNATURES[sig]);
         return TERRAIN_SIGNATURES[sig] || null;
     }
 
