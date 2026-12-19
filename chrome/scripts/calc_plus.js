@@ -7111,6 +7111,15 @@ class DamageCalculator {
             node.defender.hp *= 10;
             node.defenderDisplayHP = node.defender.hp;
 
+            if ((node.attacker.co.co_name !== 'DS Olaf') && (node.defender.co.co_name !== 'DS Olaf')) {
+                // remove snow if neither is DS Olaf
+                node.toggleSnow(false);
+            } else if (((node.attacker.co.co_name === "DS Olaf" && node.attacker.power !== 'N') ||
+                        (node.defender.co.co_name === "DS Olaf" && node.defender.power !== 'N'))) {
+                // add snow if DS Olaf power is active
+                node.toggleSnow(true);
+            }
+
             // console.log(node.attacker, node.defender);
             return true;
         }
@@ -8221,6 +8230,15 @@ class DamageCalculator {
                     calcDisplay.innerHTML = this.getInnerHTML(); // Update the display
                     this.saveSession(); //save session data
                 }
+
+                if ((this.currentNode.attacker.co.co_name !== 'DS Olaf') && (this.currentNode.defender.co.co_name !== 'DS Olaf')) {
+                    // remove snow if neither is DS Olaf
+                    this.currentNode.toggleSnow(false);
+                } else if (((this.currentNode.attacker.co.co_name === "DS Olaf" && this.currentNode.attacker.power !== 'N') ||
+                            (this.currentNode.defender.co.co_name === "DS Olaf" && this.currentNode.defender.power !== 'N'))) {
+                    // add snow if DS Olaf power is active
+                    this.currentNode.toggleSnow(true);
+                }
             }
         };
 
@@ -8725,6 +8743,15 @@ class DamageCalculator {
                 node.attacker.co = CO_LIST[co];
             } else {
                 node.defender.co = CO_LIST[co];
+            }
+
+            if ((node.attacker.co.co_name !== 'DS Olaf') && (node.defender.co.co_name !== 'DS Olaf')) {
+                // remove snow if neither is DS Olaf
+                node.toggleSnow(false);
+            } else if (((node.attacker.co.co_name === "DS Olaf" && node.attacker.power !== 'N') ||
+                        (node.defender.co.co_name === "DS Olaf" && node.defender.power !== 'N'))) {
+                // add snow if DS Olaf power is active
+                node.toggleSnow(true);
             }
 
             this.closeMenu('select-co');
