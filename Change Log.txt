@@ -1,3 +1,11 @@
+1.4.0
+    Features
+        1. Added AW1 and AWDS COs.
+    Fixes
+        1. Fixed bug when copying Von Bolt data when COP selected on old DC.
+        2. Fixed bug where deleting calc didn't resize properly.
+    Notes
+        1. Click select and Copy buttons do not copy new COs correctly due to the way AWBW handles the new COs. New COs can still be selected manually.
 1.3.3
     Fixes
         1. Fixed bug with selecting units in move planner.
