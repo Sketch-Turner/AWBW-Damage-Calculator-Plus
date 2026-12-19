@@ -7493,9 +7493,9 @@ class DamageCalculator {
     }
 
     orient() {
-        if (this.activeCalcTree) {
-            this.activeCalcTree.root.orient(0,0);
-        }
+        this.calcTreeList.forEach(tree => {
+            tree.root.orient(0, 0);
+        });
     }
 
     //return next id, increment id
@@ -8481,7 +8481,7 @@ class DamageCalculator {
 
                 const id = parseInt(svgNode.getAttribute('data-id'));
                 const selectedNode = this.selectNode(id);
-                        
+
                 if (selectedNode) {
                     //update current node values
                     this.currentNode = selectedNode;
@@ -8491,6 +8491,7 @@ class DamageCalculator {
                         for (const key in this.isMenuOpen) {
                             this.closeMenu(key);//close all menus
                         }
+
                         //set new current node
                         if (this.currentNode.parent) this.currentNode = this.currentNode.parent;
                         this.deleteNode(id);
