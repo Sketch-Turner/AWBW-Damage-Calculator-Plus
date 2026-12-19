@@ -280,3900 +280,4835 @@ const LUCK_DATA = {
 const CO_DATA = {
     "andy": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 1, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             }
         }
     },
     "hachi": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 0.9, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 0.5, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 0.5, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 0.9},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 0.5},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 0.5}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "jake": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0.1},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0.2},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0.4}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 0.1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 0.2},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 0.4}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 1},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 1}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 1},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 1}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 1},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 1}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 1},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 1}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "max": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": -1},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1}
+            "7": { //Arty
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": -1},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1}
+            "8": { //Rocket
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": -1},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1}
+            "10": { //Missile
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": -1},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1}
+            "15": { //Battleship
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": -1},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1}
+            "29": { //Carrier
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": -1},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": -1}
+            "960900": { //Piperunner
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.4, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.6, "defense": 0.1, "move": 2, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
             }
         }
     },
     "nell": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 19, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 59, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 99, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 19, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 59, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 99, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "rachel": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 39, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 39, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Missile": {
             "SCOP": {"footsoldier": 3, "unit_value": 3, "unit_hp": 3}
         },
         "Units": {
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "sami": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0.3, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.8, "defense": 0.1, "move": 2, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0.3, "defense": 0},
+                "COP": {"attack": 0.6, "defense": 0.1},
+                "SCOP": {"attack": 0.8, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0.3, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.8, "defense": 0.1, "move": 2, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0.3, "defense": 0},
+                "COP": {"attack": 0.6, "defense": 0.1},
+                "SCOP": {"attack": 0.8, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 1, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 1, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 1, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 1, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             }
         }
     },
     "colin": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 0.8, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 0.8, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 0.8, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 0.8},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 0.8},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 0.8}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             }
         }
     },
     "grit": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 1},
-                "COP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 2},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 3}
+            "7": { //Arty
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.5, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 1},
-                "COP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 2},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 3}
+            "8": { //Rocket
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.5, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 1},
-                "COP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 2},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 3}
+            "10": { //Missile
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.5, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 1},
-                "COP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 2},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 3}
+            "15": { //Battleship
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.5, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 1},
-                "COP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 2},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 3}
+            "29": { //Carrier
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.5, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0.2, "defense": 0, "move": 0, "range": 1},
-                "COP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 2},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 3}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.5, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": -0.2, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": {"attack": -0.1, "defense": 0.1}
             }
         }
     },
     "olaf": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "sasha": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "drake": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": -0.3, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": -0.3, "defense": 0},
+                "COP": {"attack": -0.2, "defense": 0.1},
+                "SCOP": {"attack": -0.2, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": -0.3, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": -0.3, "defense": 0},
+                "COP": {"attack": -0.2, "defense": 0.1},
+                "SCOP": {"attack": -0.2, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": -0.3, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": -0.3, "defense": 0},
+                "COP": {"attack": -0.2, "defense": 0.1},
+                "SCOP": {"attack": -0.2, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.2, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.2, "move": 1, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0.1},
+                "COP": {"attack": 0.1, "defense": 0.2},
+                "SCOP": {"attack": 0.1, "defense": 0.2}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.2, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.2, "move": 1, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0.1},
+                "COP": {"attack": 0.1, "defense": 0.2},
+                "SCOP": {"attack": 0.1, "defense": 0.2}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "COP": {"attack": 0, "defense": 0.2, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.2, "move": 1, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0.1},
+                "COP": {"attack": 0, "defense": 0.2},
+                "SCOP": {"attack": 0, "defense": 0.2}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.2, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.2, "move": 1, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0.1},
+                "COP": {"attack": 0.1, "defense": 0.2},
+                "SCOP": {"attack": 0.1, "defense": 0.2}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "COP": {"attack": 0, "defense": 0.2, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.2, "move": 1, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0.1},
+                "COP": {"attack": 0, "defense": 0.2},
+                "SCOP": {"attack": 0, "defense": 0.2}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.2, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.2, "move": 1, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0.1},
+                "COP": {"attack": 0.1, "defense": 0.2},
+                "SCOP": {"attack": 0.1, "defense": 0.2}
             },
-            "30": {
-                "D2D": {"attack": -0.3, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": -0.3, "defense": 0},
+                "COP": {"attack": -0.2, "defense": 0.1},
+                "SCOP": {"attack": -0.2, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "eagle": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0.15, "defense": 0.1, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0.15, "defense": 0.1},
+                "COP": {"attack": 0.3, "defense": 0.3},
+                "SCOP": {"attack": 0.3, "defense": 0.3}
             },
-            "12": {
-                "D2D": {"attack": 0.15, "defense": 0.1, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0.15, "defense": 0.1},
+                "COP": {"attack": 0.3, "defense": 0.3},
+                "SCOP": {"attack": 0.3, "defense": 0.3}
             },
-            "13": {
-                "D2D": {"attack": 0.15, "defense": 0.1, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0.15, "defense": 0.1},
+                "COP": {"attack": 0.3, "defense": 0.3},
+                "SCOP": {"attack": 0.3, "defense": 0.3}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0.1},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.3}
             },
-            "15": {
-                "D2D": {"attack": -0.3, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": -0.3, "defense": 0},
+                "COP": {"attack": -0.2, "defense": 0.1},
+                "SCOP": {"attack": -0.2, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": -0.3, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": -0.3, "defense": 0},
+                "COP": {"attack": -0.2, "defense": 0.1},
+                "SCOP": {"attack": -0.2, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": -0.3, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": -0.3, "defense": 0},
+                "COP": {"attack": -0.2, "defense": 0.1},
+                "SCOP": {"attack": -0.2, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": -0.3, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.2, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": -0.3, "defense": 0},
+                "COP": {"attack": -0.2, "defense": 0.1},
+                "SCOP": {"attack": -0.2, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0.15, "defense": 0.1, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0.15, "defense": 0.1},
+                "COP": {"attack": 0.3, "defense": 0.3},
+                "SCOP": {"attack": 0.3, "defense": 0.3}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0.1},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.3}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "javier": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0.2, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0.4, "tower_multiplier": 2, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0.8, "tower_multiplier": 3, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"indirect_defense": 0.2, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"indirect_defense": 0.4, "tower_multiplier": 2, "good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"indirect_defense": 0.8, "tower_multiplier": 3, "good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "jess": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 2, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.3, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 2, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.3, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 2, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.3, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 2, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.3, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 2, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.3, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 2, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.3, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 2, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.3, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 2, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.3, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 2, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.3, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.3, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 2, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.3, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             }
         }
     },
     "grimm": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "2": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "3": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "4": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "5": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": -0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": -0.2},
+                "COP": {"attack": 0, "defense": -0.1},
+                "SCOP": {"attack": 0, "defense": -0.1}
             },
-            "7": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "8": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "9": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "10": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "11": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "12": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "13": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": -0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": -0.2},
+                "COP": {"attack": 0, "defense": -0.1},
+                "SCOP": {"attack": 0, "defense": -0.1}
             },
-            "15": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "16": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": -0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": -0.2},
+                "COP": {"attack": 0, "defense": -0.1},
+                "SCOP": {"attack": 0, "defense": -0.1}
             },
-            "18": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": -0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": -0.2},
+                "COP": {"attack": 0, "defense": -0.1},
+                "SCOP": {"attack": 0, "defense": -0.1}
             },
-            "29": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "30": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "46": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": -0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": -0.2},
+                "COP": {"attack": 0, "defense": -0.1},
+                "SCOP": {"attack": 0, "defense": -0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0.3, "defense": -0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0.6, "defense": -0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.9, "defense": -0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0.3, "defense": -0.2},
+                "COP": {"attack": 0.6, "defense": -0.1},
+                "SCOP": {"attack": 0.9, "defense": -0.1}
             }
         }
     },
     "kanbei": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1.2, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1.2, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0.5, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1.2, "attack_bonus_plain": 0}
+            "D2D": {"counter_bonus": 0, "good_luck": 9, "bad_luck": 0, "unit_cost": 1.2},
+            "COP": {"counter_bonus": 0, "good_luck": 9, "bad_luck": 0, "unit_cost": 1.2},
+            "SCOP": {"counter_bonus": 0.5, "good_luck": 9, "bad_luck": 0, "unit_cost": 1.2}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "2": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "3": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "4": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "5": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.6, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0.3},
+                "COP": {"attack": 0, "defense": 0.4},
+                "SCOP": {"attack": 0, "defense": 0.6}
             },
-            "7": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "8": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "9": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "10": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "11": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "12": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "13": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.6, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0.3},
+                "COP": {"attack": 0, "defense": 0.4},
+                "SCOP": {"attack": 0, "defense": 0.6}
             },
-            "15": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "16": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.6, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0.3},
+                "COP": {"attack": 0, "defense": 0.4},
+                "SCOP": {"attack": 0, "defense": 0.6}
             },
-            "18": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.6, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0.3},
+                "COP": {"attack": 0, "defense": 0.4},
+                "SCOP": {"attack": 0, "defense": 0.6}
             },
-            "29": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "30": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "46": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "960900": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.6, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0.3},
+                "COP": {"attack": 0, "defense": 0.4},
+                "SCOP": {"attack": 0, "defense": 0.6}
             },
-            "1141438": {
-                "D2D": {"attack": 0.3, "defense": 0.3, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.4, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.6, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0.3, "defense": 0.3},
+                "COP": {"attack": 0.5, "defense": 0.4},
+                "SCOP": {"attack": 0.5, "defense": 0.6}
             }
         }
     },
     "sensei": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0.4, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0.4, "defense": 0},
+                "COP": {"attack": 0.5, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0.4, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.5, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0.4, "defense": 0},
+                "COP": {"attack": 0.5, "defense": 0.1},
+                "SCOP": {"attack": 0.5, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 1, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0.5, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.75, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.75, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.75, "defense": 0.1},
+                "SCOP": {"attack": 0.75, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 1, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 1, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 1, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": -0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             }
         }
     },
     "sonja": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0.5, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 9, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0.5, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 9, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 9, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"counter_bonus": 0.5, "good_luck": 9, "bad_luck": 9, "unit_cost": 1},
+            "COP": {"counter_bonus": 0.5, "good_luck": 9, "bad_luck": 9, "unit_cost": 1},
+            "SCOP": {"counter_bonus": 0, "good_luck": 9, "bad_luck": 9, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "adder": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "flak": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 24, "bad_luck": 9, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 49, "bad_luck": 19, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 89, "bad_luck": 39, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 24, "bad_luck": 9, "unit_cost": 1},
+            "COP": {"good_luck": 49, "bad_luck": 19, "unit_cost": 1},
+            "SCOP": {"good_luck": 89, "bad_luck": 39, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "hawke": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0.1, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.2, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0.1, "defense": 0},
+                "COP": {"attack": 0.2, "defense": 0.1},
+                "SCOP": {"attack": 0.2, "defense": 0.1}
             }
         }
     },
     "jugger": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 29, "bad_luck": 14, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 54, "bad_luck": 24, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 94, "bad_luck": 44, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 29, "bad_luck": 14, "unit_cost": 1},
+            "COP": {"good_luck": 54, "bad_luck": 24, "unit_cost": 1},
+            "SCOP": {"good_luck": 94, "bad_luck": 44, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "kindle": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0.4, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0.8, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 1.3, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"attack_bonus_prop": 0.4, "good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"attack_bonus_prop": 0.8, "good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"attack_bonus_prop": 1.3, "good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "koal": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0.1, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0.2, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0.3, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"attack_bonus_road": 0.1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"attack_bonus_road": 0.2, "good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"attack_bonus_road": 0.3, "good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 2, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 1, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 2, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "lash": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units":{
-            "1": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "2": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "3": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "4": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "5": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "7": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "8": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "9": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "10": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "11": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "12": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "13": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "15": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "16": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "18": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "29": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "30": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "46": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "960900": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.1, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
             },
-            "1141438": {
-                "D2D": {"attack": 0, "defense": 0, "move": 0, "range": 0},
-                "COP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
-                "SCOP": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
             }
         }
     },
     "sturm": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Missile": {
             "COP": {"unit_value": 4},
             "SCOP": {"unit_value": 8}
         },
         "Units": {
-            "1": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "1": { //Infantry
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "2": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "2": { //Mech
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "3": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "3": { //Md.Tank
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "4": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "4": { //Tank
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "5": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "5": { //Recon
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0}
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0.2},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.3}
             },
-            "7": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "7": { //Arty
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "8": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "8": { //Rocket
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "9": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "9": { //Anti-Air
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "10": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "10": { //Missile
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "11": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "11": { //Fighter
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "12": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "12": { //Bomber
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "13": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "13": { //B-Copter
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0}
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0.2},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.3}
             },
-            "15": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "15": { //Battleship
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "16": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "16": { //Cruiser
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0}
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0.2},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.3}
             },
-            "18": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "18": { //Sub
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0}
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0.2},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.3}
             },
-            "29": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "29": { //Carrier
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "30": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "30": { //Stealth
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "46": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "46": { //Neotank
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "960900": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "960900": { //Piperunner
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": 0, "defense": 0.3, "move": 0, "range": 0}
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0.2},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.3}
             },
-            "1141438": {
-                "D2D": {"attack": -0.2, "defense": 0.2, "move": 0, "range": 0},
-                "COP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0},
-                "SCOP": {"attack": -0.1, "defense": 0.3, "move": 0, "range": 0}
+            "1141438": { //Mega Tank
+                "D2D": {"attack": -0.2, "defense": 0.2},
+                "COP": {"attack": -0.1, "defense": 0.3},
+                "SCOP": {"attack": -0.1, "defense": 0.3}
             }
         }
     },
     "vonbolt": {
         "Global": {
-            "D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
             "COP": null,
-            "SCOP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0}
-        },
-        "Missile": {
-            "SCOP": {"unit_value_stun": 3}
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
         },
         "Units": {
-            "1": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "1": { //Infantry
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "2": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "2": { //Mech
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "3": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "3": { //Md.Tank
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "4": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "4": { //Tank
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "5": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "5": { //Recon
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "6": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0, "defense": 0.2}
             },
-            "7": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "7": { //Arty
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "8": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "8": { //Rocket
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "9": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "9": { //Anti-Air
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "10": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "10": { //Missile
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "11": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "11": { //Fighter
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "12": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "12": { //Bomber
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "13": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "13": { //B-Copter
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "14": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0, "defense": 0.2}
             },
-            "15": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "15": { //Battleship
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "16": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "16": { //Cruiser
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "17": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0, "defense": 0.2}
             },
-            "18": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "18": { //Sub
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "28": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0, "defense": 0.2}
             },
-            "29": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "29": { //Carrier
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "30": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "30": { //Stealth
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "46": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "46": { //Neotank
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "960900": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "960900": { //Piperunner
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             },
-            "968731": {
-                "D2D": {"attack": 0, "defense": 0.1, "move": 0, "range": 0},
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0, "defense": 0.2}
             },
-            "1141438": {
-                "D2D": {"attack": 0.1, "defense": 0.1, "move": 0, "range": 0},
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0.1, "defense": 0.1},
                 "COP": null,
-                "SCOP": {"attack": 0.2, "defense": 0.2, "move": 0, "range": 0}
+                "SCOP": {"attack": 0.2, "defense": 0.2}
             }
         }
     },
     "cloneandy": {
 		"Global": {
-			"D2D": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
-			"COP": {"attack_bonus_road": 0, "attack_bonus_prop": 0, "counter_bonus": 0, "indirect_defense": 0, "tower_multiplier": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1, "attack_bonus_plain": 0},
+			"D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+			"COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
 			"SCOP": null
 		},
 		"Units":{
-			"1": {
+			"1": { //Infantry
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"2": {
+			"2": { //Mech
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"3": {
+			"3": { //Md.Tank
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"4": {
+			"4": { //Tank
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"5": {
+			"5": { //Recon
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"6": {
+			"6": { //APC
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0, "defense": 0.1},
 				"SCOP": null
 			},
-			"7": {
+			"7": { //Arty
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"8": {
+			"8": { //Rocket
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"9": {
+			"9": { //Anti-Air
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"10": {
+			"10": { //Missile
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"11": {
+			"11": { //Fighter
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"12": {
+			"12": { //Bomber
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"13": {
+			"13": { //B-Copter
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"14": {
+			"14": { //T-Copter
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0, "defense": 0.1},
 				"SCOP": null
 			},
-			"15": {
+			"15": { //Battleship
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"16": {
+			"16": { //Cruiser
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"17": {
+			"17": { //Lander
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0, "defense": 0.1},
 				"SCOP": null
 			},
-			"18": {
+			"18": { //Sub
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"28": {
+			"28": { //Black Boat
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0, "defense": 0.1},
 				"SCOP": null
 			},
-			"29": {
+			"29": { //Carrier
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"30": {
+			"30": { //Stealth
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"46": {
+			"46": { //Neotank
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"960900": {
+			"960900": { //Piperunner
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			},
-			"968731": {
+			"968731": { //Black Bomb
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0, "defense": 0.1},
 				"SCOP": null
 			},
-			"1141438": {
+			"1141438": { //Mega Tank
 				"D2D": {"attack": 0, "defense": 0},
 				"COP": {"attack": 0.1, "defense": 0.1},
 				"SCOP": null
 			}
 		}
-	}
+	},
+    "campaignsturm": {
+		"Global": {
+			"D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+			"COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+			"SCOP": null
+		},
+		"Units":{
+			"1": { //Infantry
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"2": { //Mech
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"3": { //Md.Tank
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"4": { //Tank
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"5": { //Recon
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"6": { //APC
+				"D2D": {"attack": 0, "defense": -0.2},
+				"COP": {"attack": 0, "defense": -0.1},
+				"SCOP": null
+			},
+			"7": { //Arty
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"8": { //Rocket
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"9": { //Anti-Air
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"10": { //Missile
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"11": { //Fighter
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"12": { //Bomber
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"13": { //B-Copter
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"14": { //T-Copter
+				"D2D": {"attack": 0, "defense": -0.2},
+				"COP": {"attack": 0, "defense": -0.1},
+				"SCOP": null
+			},
+			"15": { //Battleship
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"16": { //Cruiser
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"17": { //Lander
+				"D2D": {"attack": 0, "defense": -0.2},
+				"COP": {"attack": 0, "defense": -0.1},
+				"SCOP": null
+			},
+			"18": { //Sub
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"28": { //Black Boat
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"29": { //Carrier
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"30": { //Stealth
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"46": { //Neotank
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"960900": { //Piperunner
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			},
+			"968731": { //Black Bomb
+				"D2D": {"attack": 0, "defense": -0.2},
+				"COP": {"attack": 0, "defense": -0.1},
+				"SCOP": null
+			},
+			"1141438": { //Mega Tank
+				"D2D": {"attack": 0.3, "defense": -0.2},
+				"COP": {"attack": 0.5, "defense": -0.1},
+				"SCOP": null
+			}
+		}
+	},
+    "aw1drake": {
+        "Global": {
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": null
+        },
+        "Units":{
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "11": { //Fighter
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "12": { //Bomber
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "13": { //B-Copter
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "30": { //Stealth
+                "D2D": {"attack": -0.2, "defense": 0},
+                "COP": {"attack": -0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            }
+        }
+    },
+    "aw1olaf": {
+        "Global": {
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": null
+        },
+        "Units":{
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            }
+        }
+    },
+    "aw1max": {
+        "Global": {
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": null
+        },
+        "Units":{
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": null
+            },
+            "3": { //Md.Tank
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            },
+            "4": { //Tank
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            },
+            "5": { //Recon
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            },
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "7": { //Arty
+                "D2D": {"attack": -0.1, "defense": -0.1},
+                "COP": {"attack": 0, "defense": 0},
+                "SCOP": null
+            },
+            "8": { //Rocket
+                "D2D": {"attack": -0.1, "defense": -0.1},
+                "COP": {"attack": 0, "defense": 0},
+                "SCOP": null
+            },
+            "9": { //Anti-Air
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            },
+            "10": { //Missile
+                "D2D": {"attack": -0.1, "defense": -0.1},
+                "COP": {"attack": 0, "defense": 0},
+                "SCOP": null
+            },
+            "11": { //Fighter
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            },
+            "12": { //Bomber
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            },
+            "13": { //B-Copter
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            },
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "15": { //Battleship
+                "D2D": {"attack": -0.1, "defense": -0.1},
+                "COP": {"attack": 0, "defense": 0},
+                "SCOP": null
+            },
+            "16": { //Cruiser
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            },
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "18": { //Sub
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            },
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "29": { //Carrier
+                "D2D": {"attack": -0.1, "defense": -0.1},
+                "COP": {"attack": 0, "defense": 0},
+                "SCOP": null
+            },
+            "30": { //Stealth
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            },
+            "46": { //Neotank
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            },
+            "960900": { //Piperunner
+                "D2D": {"attack": -0.1, "defense": -0.1},
+                "COP": {"attack": 0, "defense": 0},
+                "SCOP": null
+            },
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": null
+            },
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0.5, "defense": 0},
+                "COP": {"attack": 0.87, "defense": 0.1},
+                "SCOP": null
+            }
+        }
+    },
+    "dsjess": {
+        "Global": {
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
+        },
+        "Units":{
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "3": { //Md.Tank
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
+            },
+            "4": { //Tank
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
+            },
+            "5": { //Recon
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
+            },
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "7": { //Arty
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
+            },
+            "8": { //Rocket
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
+            },
+            "9": { //Anti-Air
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
+            },
+            "10": { //Missile
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
+            },
+            "11": { //Fighter
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "12": { //Bomber
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "13": { //B-Copter
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "15": { //Battleship
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "16": { //Cruiser
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "18": { //Sub
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "29": { //Carrier
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "30": { //Stealth
+                "D2D": {"attack": -0.1, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "46": { //Neotank
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
+            },
+            "960900": { //Piperunner
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
+            },
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0.2, "defense": 0},
+                "COP": {"attack": 0.4, "defense": 0.1},
+                "SCOP": {"attack": 0.6, "defense": 0.1}
+            }
+        }
+    },
+    "dskanbei": {
+        "Global": {
+            "D2D": {"counter_bonus": 0, "good_luck": 9, "bad_luck": 0, "unit_cost": 1.2},
+            "COP": {"counter_bonus": 0, "good_luck": 9, "bad_luck": 0, "unit_cost": 1.2},
+            "SCOP": {"counter_bonus": 1, "good_luck": 9, "bad_luck": 0, "unit_cost": 1.2}
+        },
+        "Units":{
+            "1": { //Infantry
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "2": { //Mech
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "3": { //Md.Tank
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "4": { //Tank
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "5": { //Recon
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0.2},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.5}
+            },
+            "7": { //Arty
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "8": { //Rocket
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "9": { //Anti-Air
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "10": { //Missile
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "11": { //Fighter
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "12": { //Bomber
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "13": { //B-Copter
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0.2},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.5}
+            },
+            "15": { //Battleship
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "16": { //Cruiser
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0.2},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.5}
+            },
+            "18": { //Sub
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0.2},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.5}
+            },
+            "29": { //Carrier
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "30": { //Stealth
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "46": { //Neotank
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "960900": { //Piperunner
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            },
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0.2},
+                "COP": {"attack": 0, "defense": 0.3},
+                "SCOP": {"attack": 0, "defense": 0.5}
+            },
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0.2, "defense": 0.2},
+                "COP": {"attack": 0.4, "defense": 0.3},
+                "SCOP": {"attack": 0.4, "defense": 0.5}
+            }
+        }
+    },
+    "dsolaf": {
+        "Global": {
+            "D2D": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "COP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1},
+            "SCOP": {"good_luck": 9, "bad_luck": 0, "unit_cost": 1}
+        },
+        "Units":{
+            "1": { //Infantry
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "2": { //Mech
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "3": { //Md.Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "4": { //Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "5": { //Recon
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "6": { //APC
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "7": { //Arty
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "8": { //Rocket
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "9": { //Anti-Air
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "10": { //Missile
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "11": { //Fighter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "12": { //Bomber
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "13": { //B-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "14": { //T-Copter
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "15": { //Battleship
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "16": { //Cruiser
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "17": { //Lander
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "18": { //Sub
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "28": { //Black Boat
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "29": { //Carrier
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "30": { //Stealth
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "46": { //Neotank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "960900": { //Piperunner
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            },
+            "968731": { //Black Bomb
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0, "defense": 0.1},
+                "SCOP": {"attack": 0, "defense": 0.1}
+            },
+            "1141438": { //Mega Tank
+                "D2D": {"attack": 0, "defense": 0},
+                "COP": {"attack": 0.1, "defense": 0.1},
+                "SCOP": {"attack": 0.1, "defense": 0.1}
+            }
+        }
+    },
 };
 const AMMO_USE = [
     [0, 9, 6, 7, 13, 15, 28, 968731, 12, 29, 16, 11, 1, 17, 3, 2, 1141438, 10, 46, 960900, 5, 8, 30, 18, 14, 4],
