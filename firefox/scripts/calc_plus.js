@@ -6248,7 +6248,7 @@ class CalcNode {
                                                             ((this.attacker.co.co_name === "DS Olaf" && this.attacker.power !== 'N') ||
                                                             (this.defender.co.co_name === "DS Olaf" && this.defender.power !== 'N'))
                                                         )) ?
-                                'calc-plus-locked' : ''}" src="${broswer.runtime.getURL('/images/snow_button.png')}" ${this.attacker.weather === 'ds_snow' ? 'id="calc-plus-blue-border"' : ''}>
+                                'calc-plus-locked' : ''}" src="${browser.runtime.getURL('/images/snow_button.png')}" ${this.attacker.weather === 'ds_snow' ? 'id="calc-plus-blue-border"' : ''}>
                             ` : ''}
                             ${!attackerNoSecondary ? `
                                 <span class="red-border-strikethru ${this.attacker.co.co_name === "DS Olaf" ? 'calc-plus-strikethrough' : ''}" ${this.attackerNoAmmoToggled ? '' : 'style="display: none;"'}></span>
@@ -6335,7 +6335,7 @@ class CalcNode {
                                                             ((this.attacker.co.co_name === "DS Olaf" && this.attacker.power !== 'N') ||
                                                             (this.defender.co.co_name === "DS Olaf" && this.defender.power !== 'N'))
                                                         )) ?
-                                'calc-plus-locked' : ''}" src="${broswer.runtime.getURL('/images/snow_button.png')}" ${this.attacker.weather === 'ds_snow' ? 'id="calc-plus-blue-border"' : ''}>
+                                'calc-plus-locked' : ''}" src="${browser.runtime.getURL('/images/snow_button.png')}" ${this.attacker.weather === 'ds_snow' ? 'id="calc-plus-blue-border"' : ''}>
                             ` : ''}
                             ${!defenderNoSecondary ? `
                                 <span class="red-border-strikethru ${this.defender.co.co_name === "DS Olaf" ? 'calc-plus-strikethrough' : ''}" ${this.defenderNoAmmoToggled ? '' : 'style="display: none;"'}></span>
@@ -8240,11 +8240,11 @@ class DamageCalculator {
                                 See you on the Global League. Good luck, have fun!!
                             </div>
                         </div>
-                        <div title="Safe Mode is ${this.safeModeOn ? 'On' : 'Off'}. Click to toggle." id="calc-plus-safe" style="display: none; margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${broswer.runtime.getURL('/images/' + (this.safeModeOn ? 'lock' : 'unlock') + '_icon.png')}"></div>
-                        <div title="Clear Session Data" id="calc-plus-clear" style="display: none; margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${broswer.runtime.getURL('/images/clear_session_icon.png')}"></div>                        
-                        <div title="Luck Mode is ${this.luckModeOn ? 'On' : 'Off'}. Click to toggle." id="calc-plus-luck-mode-toggle" style=" margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${broswer.runtime.getURL('/images/' + (this.luckModeOn ? 'showing_luck' : 'hiding_luck') + '_icon.png')}"></div>
-                        <div title="Lookup Mode is ${this.lookupModeOn ? 'On' : 'Off'}. Click to toggle." id="calc-plus-lookup-mode-toggle" style="margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${broswer.runtime.getURL('/images/' + (this.lookupModeOn ? 'showing_lookup' : 'hiding_lookup') + '_icon.png')}"></div>                        <div title="Shrink" id="calc-plus-shrink" style="margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${broswer.runtime.getURL('/images/shrink_icon.png')}"></div>
-                        <div title="Expand" id="calc-plus-grow" style="margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${broswer.runtime.getURL('/images/grow_icon.png')}"></div>
+                        <div title="Safe Mode is ${this.safeModeOn ? 'On' : 'Off'}. Click to toggle." id="calc-plus-safe" style="display: none; margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${browser.runtime.getURL('/images/' + (this.safeModeOn ? 'lock' : 'unlock') + '_icon.png')}"></div>
+                        <div title="Clear Session Data" id="calc-plus-clear" style="display: none; margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${browser.runtime.getURL('/images/clear_session_icon.png')}"></div>                        
+                        <div title="Luck Mode is ${this.luckModeOn ? 'On' : 'Off'}. Click to toggle." id="calc-plus-luck-mode-toggle" style=" margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${browser.runtime.getURL('/images/' + (this.luckModeOn ? 'showing_luck' : 'hiding_luck') + '_icon.png')}"></div>
+                        <div title="Lookup Mode is ${this.lookupModeOn ? 'On' : 'Off'}. Click to toggle." id="calc-plus-lookup-mode-toggle" style="margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${browser.runtime.getURL('/images/' + (this.lookupModeOn ? 'showing_lookup' : 'hiding_lookup') + '_icon.png')}"></div>                        <div title="Shrink" id="calc-plus-shrink" style="margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${browser.runtime.getURL('/images/shrink_icon.png')}"></div>
+                        <div title="Expand" id="calc-plus-grow" style="margin-top: 4px; margin-right: 9px; height: 16px;"><img src="${browser.runtime.getURL('/images/grow_icon.png')}"></div>
                         <div title="Hide" class="close-calc-plus">&#10005;</div>
                     </span>
                 </header>
