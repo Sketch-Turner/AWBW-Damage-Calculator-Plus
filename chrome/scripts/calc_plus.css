@@ -353,11 +353,6 @@
     width: 106px;
 }
 
-#calc-plus-ammo-options {
-    margin-top: 4px;
-    margin-bottom: 0px;
-}
-
 .calc-plus-co-menu {
     display: flex;
     flex-direction: column;
@@ -431,4 +426,9 @@
 
 .calc-plus-co-menu-page.active {
     display: grid;
+}
+
+.calc-plus-strikethrough {
+    width: 48%;
+    height: 94%;
 }

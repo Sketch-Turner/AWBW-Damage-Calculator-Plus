@@ -1,5 +1,6 @@
 Bugs
-
+    add 2 delete, no resize
+    von bolt power when copying from old dc
 Todo
     extra Andy-Andy calc???
     prune undefined tree?

@@ -5137,7 +5137,13 @@ class CalcNode {
                         <img src="terrain/aw2/${attackerCountry+this.attacker['terrain']['terrain_name'].toLowerCase().replaceAll(' ', '').replaceAll('?', '')}.gif" class="selected-terrain">
                         <div class="terrain-stars">
                             <img src="terrain/terrainstar.gif">
-                            <p>${(this.attacker.co.co_name === 'Lash' && this.attacker.power === 'S') ? this.attacker['terrain']['terrain_defense'] * 2 : this.attacker['terrain']['terrain_defense']}</p>
+                            <p>
+                            ${
+                                (this.attacker.co.co_name === 'Lash' && this.attacker.power === 'S') ? this.attacker['terrain']['terrain_defense'] * 2 :
+                                (this.attacker.co.co_name === 'AW1 Drake' && [15, 16, 17, 18, 28, 29].includes(this.attacker.unit.units_id)) ? this.attacker['terrain']['terrain_defense'] + 2 : 
+                                this.attacker['terrain']['terrain_defense']
+                            }
+                            </p>
                         </div>
                     </div>
                 </div> 
@@ -5152,10 +5158,20 @@ class CalcNode {
                             ` : ''}
                         </div>
                     </div> 
-                    <div class="ammo-options" id="calc-plus-ammo-options"${attackerNoSecondary ? 'style="visibility: hidden;"' : ''}>
-                        <div class="option">
-                            <span class="red-border-strikethru" ${this.attackerNoAmmoToggled ? '' : 'style="display: none;"'}></span>
-                            <img src="terrain/ammo_button.gif" ${this.attackerNoAmmoToggled ? 'class="red-border"' : ''}>
+                    <div class="ammo-options" id="calc-plus-options" style="flex-direction: column; width: 57px">
+                        <div class="option" style="margin: 0px 0px;">
+                            ${this.attacker.co.co_name === "DS Olaf" ? `
+                                <img class="snow-button ${(this.safeModeOn && 
+                                                            (!atRoot && (this.parent.attacker.weather || this.parent.defender.weather) || 
+                                                            ((this.attacker.co.co_name === "DS Olaf" && this.attacker.power !== 'N') ||
+                                                            (this.defender.co.co_name === "DS Olaf" && this.defender.power !== 'N'))
+                                                        )) ?
+                                'calc-plus-locked' : ''}" src="${chrome.runtime.getURL('/images/snow_button.png')}" ${this.attacker.weather === 'ds_snow' ? 'id="calc-plus-blue-border"' : ''}>
+                            ` : ''}
+                            ${!attackerNoSecondary ? `
+                                <span class="red-border-strikethru ${this.attacker.co.co_name === "DS Olaf" ? 'calc-plus-strikethrough' : ''}" ${this.attackerNoAmmoToggled ? '' : 'style="display: none;"'}></span>
+                                <img src="terrain/ammo_button.gif" class="${this.attackerNoAmmoToggled ? 'red-border' : ''}">
+                            ` : ''}
                         </div>
                     </div>
                 </div>
@@ -5204,7 +5220,13 @@ class CalcNode {
                         <img src="terrain/aw2/${defenderCountry+this.defender['terrain']['terrain_name'].toLowerCase().replaceAll(' ', '').replaceAll('?', '')}.gif" class="selected-terrain">
                         <div class="terrain-stars">
                             <img src="terrain/terrainstar.gif">
-                            <p>${(this.defender.co.co_name === 'Lash' && this.defender.power === 'S') ? this.defender['terrain']['terrain_defense'] * 2 : this.defender['terrain']['terrain_defense']}</p>
+                            <p>
+                            ${
+                                (this.defender.co.co_name === 'Lash' && this.defender.power === 'S') ? this.defender['terrain']['terrain_defense'] * 2 :
+                                (this.defender.co.co_name === 'AW1 Drake' && [15, 16, 17, 18, 28, 29].includes(this.defender.unit.units_id)) ? this.defender['terrain']['terrain_defense'] + 2 : 
+                                this.defender['terrain']['terrain_defense']
+                            }
+                            </p>
                         </div>
                     </div>
                 </div> 
@@ -5219,10 +5241,20 @@ class CalcNode {
                             ` : ''}
                         </div>
                     </div> 
-                    <div class="ammo-options" id="calc-plus-ammo-options"${defenderNoSecondary ? 'style="visibility: hidden;"' : ''}>
-                        <div class="option ${(this.safeModeOn && !atRoot && this.parent.defenderNoAmmoToggled) ? 'calc-plus-locked' : ''}">
-                            <span class="red-border-strikethru ${(this.safeModeOn && !atRoot && this.parent.defenderNoAmmoToggled) ? 'calc-plus-locked' : ''}" ${this.defenderNoAmmoToggled ? '' : 'style="display: none;"'}></span>
-                            <img src="terrain/ammo_button.gif" ${this.defenderNoAmmoToggled ? 'class="red-border ' + ((this.safeModeOn && !atRoot && this.parent.defenderNoAmmoToggled) ? 'calc-plus-locked' : '') + '"' : ''}>
+                    <div class="ammo-options" id="calc-plus-options" style="flex-direction: column; width: 57px">
+                        <div class="option" style="margin: 0px 0px;">
+                            ${this.defender.co.co_name === "DS Olaf" ? `
+                                <img class="snow-button ${(this.safeModeOn && 
+                                                            (!atRoot && (this.parent.attacker.weather || this.parent.defender.weather) || 
+                                                            ((this.attacker.co.co_name === "DS Olaf" && this.attacker.power !== 'N') ||
+                                                            (this.defender.co.co_name === "DS Olaf" && this.defender.power !== 'N'))
+                                                        )) ?
+                                'calc-plus-locked' : ''}" src="${chrome.runtime.getURL('/images/snow_button.png')}" ${this.attacker.weather === 'ds_snow' ? 'id="calc-plus-blue-border"' : ''}>
+                            ` : ''}
+                            ${!defenderNoSecondary ? `
+                                <span class="red-border-strikethru ${this.defender.co.co_name === "DS Olaf" ? 'calc-plus-strikethrough' : ''}" ${this.defenderNoAmmoToggled ? '' : 'style="display: none;"'}></span>
+                                <img src="terrain/ammo_button.gif" class="${this.defenderNoAmmoToggled ? 'red-border' : ''}">
+                            ` : ''}
                         </div>
                     </div>
                 </div>
@@ -5538,9 +5570,32 @@ class CalcNode {
             child.attacker.funds = this.attacker.funds;
             child.attacker.power = this.attacker.power;
             child.attacker.co = this.attacker.co;
+            child.attacker.weather = this.attacker.weather;
+            child.defender.weather = this.defender.weather;
+
 
             child.isValid = (child.defenderDisplayHP > 0) && this.isValid;
             child.refactor();
+        }
+    }
+
+    // toggle ds_snow and updates calc results
+    // snow may only be toggled off if DS Olaf power is not active
+    // snow is toggled for self and all children
+    toggleSnow(isSnowing) {
+        if ((!(this.attacker.co.co_name === 'DS Olaf' && this.attacker.power !== 'N') && 
+             !(this.defender.co.co_name === 'DS Olaf' && this.defender.power !== 'N')) ||
+             isSnowing || !this.safeModeOn) {
+            this.attacker.weather = (isSnowing) ? 'ds_snow' : null;
+            this.defender.weather = this.attacker.weather;
+
+            // update calc
+            this.updateCalcResults();
+
+            // cascade
+            this.children.forEach(child => {
+                child.toggleSnow(isSnowing);
+            });
         }
     }
 }
@@ -5760,9 +5815,15 @@ class BuiltinCalculator {
         else if (attacker.co.co_name === "Javier") {
             towerBonus *= this.lookupGlobal(attacker, "tower_multiplier");
         }
-        
+        // ds olaf
+        else if (attacker.co.co_name === "DS Olaf") {
+            if (attacker.weather === "ds_snow") {
+                coBonus += 0.2;
+            }
+        }
+
         // Kanbei / Sonja counter 
-        if (is_counter && ["Kanbei", "Sonja"].includes(attacker.co.co_name)) {
+        if (is_counter && ["Kanbei", "Sonja", "DS Kanbei"].includes(attacker.co.co_name)) {
             const temp_power = attacker.power;
             attacker.power = "N";
             const d2d = 1 + this.lookupUnit(attacker, "attack");
@@ -5797,12 +5858,20 @@ class BuiltinCalculator {
         if ([11, 12, 13, 14, 30, 968731].includes(defender.unit.units_id)) {
             terrain_def = 0;
         } else {
-            terrain_def = defender.terrain.terrain_defense * this.getDisplayHP(defender) / 100;
+            let base_def = defender.terrain.terrain_defense;
 
             // lash scop
             if (defender.co.co_name === "Lash" && defender.power === "S") {
-                terrain_def *= 2;
+                base_def *= 2;
             }
+            // aw1 drake
+            else if (defender.co.co_name === "AW1 Drake") {
+                // naval units +2 stars
+                if ([15, 16, 17, 18, 28, 29].includes(defender.unit.units_id)) {
+                    base_def += 2;
+                }
+            }
+            terrain_def =  base_def * this.getDisplayHP(defender) / 100;
         }
 
         return Math.trunc(100 + coBonus * 100 + terrain_def * 100);
@@ -7237,6 +7306,7 @@ class DamageCalculator {
             const toggleCOP = event.target.closest('.toggle-cop');
             const toggleSCOP = event.target.closest('.toggle-scop');
             const toggleAmmo = event.target.closest('.ammo-options');
+            const toggleSnow = event.target.closest('.snow-button');
             const selectCO = event.target.closest('.selected-co');
             const selectTerrain = event.target.closest('.selected-terrain');
             const selectUnit = event.target.closest('.selected-unit');
@@ -7329,12 +7399,21 @@ class DamageCalculator {
                             //changes to root are always allowed
                             if (toggleCOP.parentNode.parentNode.parentNode.parentNode.classList[0].replace('calculator-', '') === 'attack') {
                                 selectedNode.attacker['power'] = (selectedNode.attacker['power'] !== 'Y') ? 'Y' : 'N';
+                                if (selectedNode.attacker.co.co_name === 'DS Olaf' && selectedNode.attacker.power === 'Y') {
+                                    selectedNode.toggleSnow(true);
+                                }
                             } else {
                                 selectedNode.defender['power'] = (selectedNode.defender['power'] !== 'Y') ? 'Y' : 'N';
+                                if (selectedNode.defender.co.co_name === 'DS Olaf' && selectedNode.defender.power === 'Y') {
+                                    selectedNode.toggleSnow(true);
+                                }
                             }
                         } else if (selectedNode.parent.attacker['power'] === 'N' && toggleCOP.parentNode.parentNode.parentNode.parentNode.classList[0].replace('calculator-', '') === 'attack') {
                             //if parent power is not active, attacker can toggle    
                             selectedNode.attacker['power'] = (selectedNode.attacker['power'] !== 'Y') ? 'Y' : 'N';
+                            if (selectedNode.attacker.co.co_name === 'DS Olaf' && selectedNode.attacker.power === 'Y') {
+                                selectedNode.toggleSnow(true);
+                            }
                         }
                     } else if (toggleSCOP && selectedNode.isValid) {
                         updateCalc = true;
@@ -7347,30 +7426,72 @@ class DamageCalculator {
                             //changes to root are always allowed
                             if (toggleSCOP.parentNode.parentNode.parentNode.parentNode.classList[0].replace('calculator-', '') === 'attack') {
                                 selectedNode.attacker['power'] = (selectedNode.attacker['power'] !== 'S') ? 'S' : 'N';
+                                if (selectedNode.attacker.co.co_name === 'DS Olaf' && selectedNode.attacker.power === 'S') {
+                                    selectedNode.toggleSnow(true);
+                                }
                             } else {
                                 selectedNode.defender['power'] = (selectedNode.defender['power'] !== 'S') ? 'S' : 'N';
+                                if (selectedNode.defender.co.co_name === 'DS Olaf' && selectedNode.defender.power === 'S') {
+                                    selectedNode.toggleSnow(true);
+                                }
                             }
                         } else if (selectedNode.parent.attacker['power'] === 'N' && toggleSCOP.parentNode.parentNode.parentNode.parentNode.classList[0].replace('calculator-', '') === 'attack') {
                             //if parent power is not active, attacker can toggle    
                             selectedNode.attacker['power'] = (selectedNode.attacker['power'] !== 'S') ? 'S' : 'N';
+                            if (selectedNode.attacker.co.co_name === 'DS Olaf' && selectedNode.attacker.power === 'S') {
+                                selectedNode.toggleSnow(true);
+                            }
+                        }
+                    } else if (toggleSnow && selectedNode.isValid) {
+                        updateDisplay = true;
+
+                        for (const key in this.isMenuOpen) {
+                            this.closeMenu(key); // close all menus
+                        }
+
+                        // cant toggle off snow while DS Olaf power is active
+                        if (!((selectedNode.attacker.co.co_name === "DS Olaf" && selectedNode.attacker.power !== 'N') ||
+                              (selectedNode.defender.co.co_name === "DS Olaf" && selectedNode.defender.power !== 'N')) ||
+                              !this.safeModeOn) {
+
+                            if (selectedNode.depth === 0 || !this.safeModeOn) {
+                                // changes to root are always allowed
+                                if (toggleSnow.parentNode.parentNode.classList[0].replace('calculator-', '') === 'attack') {
+                                    selectedNode.toggleSnow(!(selectedNode.attacker.weather === 'ds_snow'));
+                                } else {
+                                    selectedNode.toggleSnow(!(selectedNode.defender.weather === 'ds_snow'));
+                                }
+                            } else if (!selectedNode.parent.attacker.weather || !selectedNode.parent.defender.weather) {
+                                // can toggle if parent weather permits
+                                if (toggleSnow.parentNode.parentNode.classList[0].replace('calculator-', '') === 'attack') {
+                                    selectedNode.toggleSnow(!(selectedNode.attacker.weather === 'ds_snow'));
+                                } else {
+                                    selectedNode.toggleSnow(!(selectedNode.defender.weather === 'ds_snow'));
+                                }
+                            }
                         }
                     } else if (toggleAmmo && selectedNode.isValid) {
                         updateCalc = true;
                         updateDisplay = true;
+
                         for (const key in this.isMenuOpen) {
-                            this.closeMenu(key);//close all menus
+                            this.closeMenu(key); // close all menus
                         }
-                        
-                        if (selectedNode.depth === 0  || !this.safeModeOn) { 
-                            //changes to root are always allowed
+
+                        if (selectedNode.depth === 0 || !this.safeModeOn) {
+                            // changes to root are always allowed
                             if (toggleAmmo.parentNode.parentNode.classList[0].replace('calculator-', '') === 'attack') {
                                 selectedNode.attackerNoAmmoToggled = !selectedNode.attackerNoAmmoToggled;
                             } else {
                                 selectedNode.defenderNoAmmoToggled = !selectedNode.defenderNoAmmoToggled;
                             }
-                        } else if (!selectedNode.parent.defenderNoAmmoToggled && toggleAmmo.parentNode.parentNode.classList[0].replace('calculator-', '') === 'defend') {
-                            //if defender parent had ammo, defender can toggle   
-                            selectedNode.defenderNoAmmoToggled = !selectedNode.defenderNoAmmoToggled;
+                        } else if (toggleAmmo.parentNode.parentNode.classList[0].replace('calculator-', '') === 'attack') {
+                            selectedNode.attackerNoAmmoToggled = !selectedNode.attackerNoAmmoToggled;
+                        } else {
+                            if (!selectedNode.parent.defenderNoAmmoToggled) {
+                                // if defender parent had ammo, defender can toggle
+                                selectedNode.defenderNoAmmoToggled = !selectedNode.defenderNoAmmoToggled;
+                            }
                         }
                     } else if (selectCO && selectedNode.isValid) {
                         updateCalc = true;
