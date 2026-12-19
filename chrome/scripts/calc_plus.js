@@ -6187,6 +6187,16 @@ class CalcNode {
     }
 
     generateAttackerHTML(atRoot, attackerHP, attackerCountry, attackerNoSecondary) {
+        let stars = this.attacker.terrain.terrain_defense;
+        if (this.attacker.co.co_name === 'AW1 Drake' && [15, 16, 17, 18, 28, 29].includes(this.attacker.unit.units_id)) {
+            stars += 2;
+        }
+        if (this.defender.co.co_name === 'DS Sonja') {
+            stars = Math.max(0, stars - this.builtinCalc.lookupGlobal(this.defender, 'terrain_star_penalty'));
+        }
+        if (this.attacker.co.co_name === 'Lash' && this.attacker.power === 'S') {
+            stars *= 2;
+        }
         return `
             <div class="calculator-attack" style="justify-content: flex-start; align-content: flex-start; width: ${this.width/2-3}px;">
                 <div class="co-options" id="calc-plus-options">
@@ -6213,13 +6223,7 @@ class CalcNode {
                         <img src="terrain/aw2/${attackerCountry+this.attacker['terrain']['terrain_name'].toLowerCase().replaceAll(' ', '').replaceAll('?', '')}.gif" class="selected-terrain">
                         <div class="terrain-stars">
                             <img src="terrain/terrainstar.gif">
-                            <p>
-                            ${
-                                (this.attacker.co.co_name === 'Lash' && this.attacker.power === 'S') ? this.attacker['terrain']['terrain_defense'] * 2 :
-                                (this.attacker.co.co_name === 'AW1 Drake' && [15, 16, 17, 18, 28, 29].includes(this.attacker.unit.units_id)) ? this.attacker['terrain']['terrain_defense'] + 2 : 
-                                this.attacker['terrain']['terrain_defense']
-                            }
-                            </p>
+                            <p>${stars}</p>
                         </div>
                     </div>
                 </div> 
@@ -6270,6 +6274,16 @@ class CalcNode {
     }
 
     generateDefenderHTML(atRoot, defenderHP, defenderCountry, defenderNoSecondary) {
+        let stars = this.defender.terrain.terrain_defense;
+        if (this.defender.co.co_name === 'AW1 Drake' && [15, 16, 17, 18, 28, 29].includes(this.defender.unit.units_id)) {
+            stars += 2;
+        }
+        if (this.attacker.co.co_name === 'DS Sonja') {
+            stars = Math.max(0, stars - this.builtinCalc.lookupGlobal(this.attacker, 'terrain_star_penalty'));
+        }
+        if (this.defender.co.co_name === 'Lash' && this.defender.power === 'S') {
+            stars *= 2;
+        }
         return `
             <div class="calculator-defend" style="justify-content: flex-start; align-content: flex-start; width: ${this.width/2-3}px;">
                 <div class="co-options" id="calc-plus-options">
@@ -6296,13 +6310,7 @@ class CalcNode {
                         <img src="terrain/aw2/${defenderCountry+this.defender['terrain']['terrain_name'].toLowerCase().replaceAll(' ', '').replaceAll('?', '')}.gif" class="selected-terrain">
                         <div class="terrain-stars">
                             <img src="terrain/terrainstar.gif">
-                            <p>
-                            ${
-                                (this.defender.co.co_name === 'Lash' && this.defender.power === 'S') ? this.defender['terrain']['terrain_defense'] * 2 :
-                                (this.defender.co.co_name === 'AW1 Drake' && [15, 16, 17, 18, 28, 29].includes(this.defender.unit.units_id)) ? this.defender['terrain']['terrain_defense'] + 2 : 
-                                this.defender['terrain']['terrain_defense']
-                            }
-                            </p>
+                            <p>${stars}</p>
                         </div>
                     </div>
                 </div> 
@@ -6938,12 +6946,8 @@ class BuiltinCalculator {
         } else {
             let base_def = defender.terrain.terrain_defense;
 
-            // lash scop
-            if (defender.co.co_name === "Lash" && defender.power === "S") {
-                base_def *= 2;
-            }
             // aw1 drake
-            else if (defender.co.co_name === "AW1 Drake") {
+            if (defender.co.co_name === "AW1 Drake") {
                 // naval units +2 stars
                 if ([15, 16, 17, 18, 28, 29].includes(defender.unit.units_id)) {
                     base_def += 2;
@@ -6953,6 +6957,11 @@ class BuiltinCalculator {
             // DS Sonja
             if (attacker.co.co_name === 'DS Sonja') {
                 base_def = Math.max(0, base_def - this.lookupGlobal(attacker, 'terrain_star_penalty'));
+            }
+
+            // lash scop
+            if (defender.co.co_name === "Lash" && defender.power === "S") {
+                base_def *= 2;
             }
 
             terrain_def =  base_def * this.getDisplayHP(defender) / 100;
@@ -7260,14 +7269,7 @@ class DamageCalculator {
             node.defender.hp *= 10;
             node.defenderDisplayHP = node.defender.hp;
 
-            if ((node.attacker.co.co_name !== 'DS Olaf') && (node.defender.co.co_name !== 'DS Olaf')) {
-                // remove snow if neither is DS Olaf
-                node.toggleSnow(false);
-            } else if (((node.attacker.co.co_name === "DS Olaf" && node.attacker.power !== 'N') ||
-                        (node.defender.co.co_name === "DS Olaf" && node.defender.power !== 'N'))) {
-                // add snow if DS Olaf power is active
-                node.toggleSnow(true);
-            }
+            node.normalizeCO();
 
             // console.log(node.attacker, node.defender);
             return true;
@@ -7666,8 +7668,21 @@ class DamageCalculator {
         const menu = document.getElementById('calc-plus-' + menuKey);
         menu.style.display = 'inline';
         if (node && portrait) {
-            menu.setAttribute('player-id', portrait.parentNode.parentNode.parentNode.classList[0].replace('calculator-', ''));
+            const player = portrait.parentNode.parentNode.parentNode.classList[0].replace('calculator-', '');
+            menu.setAttribute('player-id', player);
             menu.setAttribute('node-id', node.id);
+            if (menuKey === 'select-co') {
+                const co = (player === 'attack') ? node.attacker.co.co_name : node.defender.co.co_name;
+                const page = CO_LIST[co.toLowerCase().replace(' ', '')].page;
+
+                menu.querySelectorAll('.calc-plus-co-menu-tabs button').forEach(button => {
+                    button.classList.toggle('active', String(button.dataset.page) === String(page));
+                });
+
+                menu.querySelectorAll('.calc-plus-co-menu-page').forEach(panel => {
+                    panel.classList.toggle('active', String(panel.dataset.page) === String(page));
+                });
+            }
             //locate menu
             const childRect = portrait.getBoundingClientRect();
             const parentRect = menu.parentNode.getBoundingClientRect();
@@ -8380,14 +8395,7 @@ class DamageCalculator {
                     this.saveSession(); //save session data
                 }
 
-                if ((this.currentNode.attacker.co.co_name !== 'DS Olaf') && (this.currentNode.defender.co.co_name !== 'DS Olaf')) {
-                    // remove snow if neither is DS Olaf
-                    this.currentNode.toggleSnow(false);
-                } else if (((this.currentNode.attacker.co.co_name === "DS Olaf" && this.currentNode.attacker.power !== 'N') ||
-                            (this.currentNode.defender.co.co_name === "DS Olaf" && this.currentNode.defender.power !== 'N'))) {
-                    // add snow if DS Olaf power is active
-                    this.currentNode.toggleSnow(true);
-                }
+                this.currentNode.normalizeCO()
             }
         };
 
@@ -8894,14 +8902,8 @@ class DamageCalculator {
                 node.defender.co = CO_LIST[co];
             }
 
-            if ((node.attacker.co.co_name !== 'DS Olaf') && (node.defender.co.co_name !== 'DS Olaf')) {
-                // remove snow if neither is DS Olaf
-                node.toggleSnow(false);
-            } else if (((node.attacker.co.co_name === "DS Olaf" && node.attacker.power !== 'N') ||
-                        (node.defender.co.co_name === "DS Olaf" && node.defender.power !== 'N'))) {
-                // add snow if DS Olaf power is active
-                node.toggleSnow(true);
-            }
+            // fix discrepancies between co/weather/powers
+            node.normalizeCO();
 
             this.closeMenu('select-co');
             this.currentNode.refactor();
