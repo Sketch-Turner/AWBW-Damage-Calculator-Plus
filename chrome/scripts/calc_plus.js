@@ -6682,6 +6682,34 @@ class CalcNode {
             });
         }
     }
+
+    // Normalizes between different versions of COs
+    normalizeCO() {
+        // aw1 no SCOP
+        if (this.attacker.power === 'S' && !CO_DATA[this.attacker.co.co_name.toLowerCase().replace(' ', '')].Global.SCOP) {
+            this.attacker.power = 'Y';
+        }
+        if (this.defender.power === 'S' && !CO_DATA[this.defender.co.co_name.toLowerCase().replace(' ', '')].Global.SCOP) {
+            this.defender.power = 'Y';
+        }
+
+        // vonbolt no COP
+        if (this.attacker.power === 'Y' && !CO_DATA[this.attacker.co.co_name.toLowerCase().replace(' ', '')].Global.COP) {
+            this.attacker.power = 'S';
+        }
+        if (this.defender.power === 'Y' && !CO_DATA[this.defender.co.co_name.toLowerCase().replace(' ', '')].Global.COP) {
+            this.defender.power = 'S';
+        }
+
+        if ((this.attacker.co.co_name !== 'DS Olaf') && (this.defender.co.co_name !== 'DS Olaf')) {
+            // remove snow if neither is DS Olaf
+            this.toggleSnow(false);
+        } else if (((this.attacker.co.co_name === "DS Olaf" && this.attacker.power !== 'N') ||
+                    (this.defender.co.co_name === "DS Olaf" && this.defender.power !== 'N'))) {
+            // add snow if DS Olaf power is active
+            this.toggleSnow(true);
+        }
+    }
 }
 
 /////////////////////////////////////////////////////
