@@ -8138,7 +8138,7 @@ class DamageCalculator {
 
         return {
             "cities": parseInt(player.numProperties) || 0,
-            "co": CO_LIST[clicked_unit_player.co_name.toLowerCase().replace(' ', '')],
+            "co": CO_LIST[player.co_name.toLowerCase().replace(' ', '')],
             "country": {"code": player.countries_code, "name": player.countries_name.replace(" ", "").toLowerCase()},
             "funds": parseInt(player.players_funds) || 0,
             "hp": parseInt(unit.units_hit_points) * 10 || 100,
