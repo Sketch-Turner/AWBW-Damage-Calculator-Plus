@@ -3,7 +3,7 @@ const OFFSET = 3;
 const TREE_OFFSET = 10;
 const SIZE_X = 340;
 const SIZE_Y = 136;
-const SIZE_Y_FOCUSED = 250;
+const SIZE_Y_FOCUSED = 255;
 const SCROLLBAR_WIDTH = 20;
 let Z_INDEX; //assigned in main
 const TILE_SIZE = 16;
