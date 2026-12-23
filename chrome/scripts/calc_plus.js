@@ -10,8 +10,8 @@ const TILE_SIZE = 16;
 const FNV_MASK = 0xffffffffffffffffn;
 const FNV_OFFSET = 0xcbf29ce484222325n;
 const FNV_PRIME = 0x100000001b3n;
-const GAME_DATA_ENDPOINT = "https://awbw.amarriner.com/api/game/fetch_game_viewer_data.php"
-const REPLAY_DATA_ENDPOINT = "https://awbw.amarriner.com/api/game/load_replay.php"
+const GAME_DATA_ENDPOINT = "https://awbw.amarriner.com/api/game/fetch_game_viewer_data.php";
+const REPLAY_DATA_ENDPOINT = "https://awbw.amarriner.com/api/game/load_replay.php";
 const GAME_DISPLAY_ENDPOINT = "https://awbw.amarriner.com/game.php";
 const SESSION_DATA_KEY = "calc-plus-data";
 const CURRENT_VERSION = "1.4.1";
@@ -7370,7 +7370,7 @@ class DamageCalculator {
                 data[k]["unit"]["units_ammo"] = ammo;
             });
         } catch (error) {
-            // console.log(error);
+            console.log('Error reading data from old DC: ', error);
             // fail
             data = null;
         }
