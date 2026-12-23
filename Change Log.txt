@@ -1,3 +1,7 @@
+1.4.1
+    Fixes
+        1. Copy from old DC now works with any combination of terrain themes.
+        2. Fixed bug with selecting units.
 1.4.0
     Features
         1. Added AW1 and AWDS COs.
